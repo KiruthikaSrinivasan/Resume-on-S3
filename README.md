@@ -9,4 +9,4 @@ step2- creating S3 bucket on AWS
      2.3 adding files into objects- Object tab
      2.4 editing bucket policy in Permissions tab
 step 3: accessing S3 endpoint
-
+![screenshot of resume](screenshot.png)
